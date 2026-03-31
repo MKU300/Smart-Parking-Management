@@ -1,0 +1,1 @@
+This project implements a Smart Parking Management System using computer vision techniques. The system monitors a parking lot via a video feed, identifies occupied and vacant parking spaces, and displays the number of free spaces in real-time. This can help drivers quickly find available spots and optimize parking lot utilization.
